@@ -40,6 +40,13 @@ export const metadata: Metadata = {
   creator: "Arocant",
   publisher: "Arocant",
   alternates: { canonical: siteUrl },
+  icons: {
+    icon: [
+      { url: "/icon.svg", type: "image/svg+xml" },
+    ],
+    shortcut: "/icon.svg",
+    apple: "/icon.svg",
+  },
   openGraph: {
     title: "Arocant — Decants Premium en Tuxtla Gutiérrez",
     description:
