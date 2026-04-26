@@ -29,9 +29,9 @@ const features = [
 
 export function About() {
   return (
-    <section id="nosotros" className="relative py-32">
+    <section id="nosotros" className="relative py-20 lg:py-32">
       <div className="container-arc">
-        <div className="grid lg:grid-cols-2 gap-20 items-center">
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
           {/* Visual — uses /perfumes/about-trio.png if present, fallback SVG trio */}
           <motion.div
             initial={{ opacity: 0 }}
@@ -64,21 +64,21 @@ export function About() {
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
           >
-            <p className="text-[11px] tracking-[0.3em] text-arc-gold uppercase mb-3">
+            <p className="text-[10px] sm:text-[11px] tracking-[0.3em] text-arc-gold uppercase mb-2 sm:mb-3">
               Nosotros
             </p>
-            <h2 className="font-display text-4xl md:text-5xl text-arc-cream font-medium leading-[1.1]">
+            <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-arc-cream font-medium leading-[1.1]">
               El lujo se mide en gotas.
             </h2>
 
-            <p className="mt-8 text-arc-muted leading-relaxed text-base max-w-md">
+            <p className="mt-6 lg:mt-8 text-arc-muted leading-relaxed text-sm sm:text-base max-w-md">
               Nacimos en Tuxtla con una idea simple: probar un perfume de 500
               dólares no debería costarte 500 dólares. Curamos las casas más
               reconocidas del mundo y las traemos a ti en formato decant, con la
               fórmula intacta del frasco original.
             </p>
 
-            <div className="mt-12 grid sm:grid-cols-3 gap-8">
+            <div className="mt-8 lg:mt-12 grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-8">
               {features.map((f) => {
                 const Icon = f.icon;
                 return (

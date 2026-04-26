@@ -29,24 +29,24 @@ export function Featured() {
   };
 
   return (
-    <section className="relative py-32 bg-arc-onyx/30">
+    <section className="relative py-20 lg:py-32 bg-arc-onyx/30">
       <div className="container-arc">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="mb-16"
+          className="mb-10 lg:mb-16"
         >
-          <p className="text-[11px] tracking-[0.3em] text-arc-gold uppercase mb-3">
+          <p className="text-[10px] sm:text-[11px] tracking-[0.3em] text-arc-gold uppercase mb-2 sm:mb-3">
             Destacados
           </p>
-          <h2 className="font-display text-4xl md:text-5xl text-arc-cream font-medium">
+          <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-arc-cream font-medium">
             Las más deseadas
           </h2>
         </motion.div>
 
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
+        <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center">
           {/* Bottle */}
           <div className="relative aspect-[4/5] bg-arc-black flex items-center justify-center">
             <motion.div
@@ -113,10 +113,10 @@ export function Featured() {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.4 }}
           >
-            <p className="text-[11px] tracking-[0.3em] text-arc-gold uppercase mb-3">
+            <p className="text-[10px] sm:text-[11px] tracking-[0.3em] text-arc-gold uppercase mb-2 sm:mb-3">
               {current.brand}
             </p>
-            <h3 className="font-display text-4xl md:text-5xl text-arc-cream font-medium leading-[1.05]">
+            <h3 className="font-display text-3xl sm:text-4xl md:text-5xl text-arc-cream font-medium leading-[1.05]">
               {current.name}
             </h3>
             <p className="mt-2 text-sm text-arc-muted">
@@ -124,7 +124,7 @@ export function Featured() {
               {current.gender.charAt(0).toUpperCase() + current.gender.slice(1)}
             </p>
 
-            <p className="mt-6 text-arc-cream/80 leading-relaxed">
+            <p className="mt-5 sm:mt-6 text-sm sm:text-base text-arc-cream/80 leading-relaxed">
               {current.description}
             </p>
 

@@ -39,19 +39,19 @@ export function FAQ() {
   const [open, setOpen] = useState<number | null>(0);
 
   return (
-    <section id="faq" className="relative py-32 bg-arc-onyx/30">
+    <section id="faq" className="relative py-20 lg:py-32 bg-arc-onyx/30">
       <div className="container-arc max-w-3xl">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="mb-12"
+          className="mb-8 lg:mb-12"
         >
-          <p className="text-[11px] tracking-[0.3em] text-arc-gold uppercase mb-3">
+          <p className="text-[10px] sm:text-[11px] tracking-[0.3em] text-arc-gold uppercase mb-2 sm:mb-3">
             Preguntas frecuentes
           </p>
-          <h2 className="font-display text-4xl md:text-5xl text-arc-cream font-medium">
+          <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-arc-cream font-medium">
             Resolvemos dudas
           </h2>
         </motion.div>
@@ -63,9 +63,9 @@ export function FAQ() {
               <div key={i} className="border-t border-arc-line last:border-b">
                 <button
                   onClick={() => setOpen(isOpen ? null : i)}
-                  className="w-full flex items-center justify-between gap-6 py-5 text-left cursor-pointer group"
+                  className="w-full flex items-center justify-between gap-4 sm:gap-6 py-4 sm:py-5 text-left cursor-pointer group"
                 >
-                  <h3 className="font-display text-base md:text-lg text-arc-cream font-medium group-hover:text-arc-gold transition-colors">
+                  <h3 className="font-display text-sm sm:text-base md:text-lg text-arc-cream font-medium group-hover:text-arc-gold transition-colors">
                     {faq.q}
                   </h3>
                   <motion.div animate={{ rotate: isOpen ? 45 : 0 }} className="flex-shrink-0">
@@ -81,7 +81,7 @@ export function FAQ() {
                       transition={{ duration: 0.25 }}
                       className="overflow-hidden"
                     >
-                      <p className="pb-5 pr-12 text-sm text-arc-muted leading-relaxed">
+                      <p className="pb-5 pr-8 sm:pr-12 text-xs sm:text-sm text-arc-muted leading-relaxed">
                         {faq.a}
                       </p>
                     </motion.div>

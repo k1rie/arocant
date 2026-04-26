@@ -25,24 +25,24 @@ const steps = [
 
 export function HowItWorks() {
   return (
-    <section id="como-funciona" className="relative py-32">
+    <section id="como-funciona" className="relative py-20 lg:py-32">
       <div className="container-arc">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="mb-20 max-w-2xl"
+          className="mb-12 lg:mb-20 max-w-2xl"
         >
-          <p className="text-[11px] tracking-[0.3em] text-arc-gold uppercase mb-3">
+          <p className="text-[10px] sm:text-[11px] tracking-[0.3em] text-arc-gold uppercase mb-2 sm:mb-3">
             Cómo funciona
           </p>
-          <h2 className="font-display text-4xl md:text-5xl text-arc-cream font-medium">
+          <h2 className="font-display text-3xl sm:text-4xl md:text-5xl text-arc-cream font-medium">
             Tres pasos. Cero fricción.
           </h2>
         </motion.div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
           {steps.map((step, i) => (
             <motion.div
               key={step.number}

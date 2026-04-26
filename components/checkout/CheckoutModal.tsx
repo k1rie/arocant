@@ -161,10 +161,10 @@ export function CheckoutModal() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: 30 }}
             transition={{ type: "spring", damping: 28, stiffness: 260 }}
-            className="fixed inset-0 z-[100] flex items-center justify-center p-4 md:p-6 pointer-events-none"
+            className="fixed inset-0 z-[100] flex items-end sm:items-center justify-center sm:p-4 md:p-6 pointer-events-none"
           >
-            <div className="w-full max-w-3xl max-h-[90vh] overflow-hidden bg-arc-onyx border border-arc-gold/30 pointer-events-auto flex flex-col">
-              <div className="flex items-center justify-between p-6 border-b border-arc-line">
+            <div className="w-full max-w-3xl max-h-[95vh] sm:max-h-[90vh] overflow-hidden bg-arc-onyx border-t sm:border border-arc-gold/30 pointer-events-auto flex flex-col">
+              <div className="flex items-center justify-between p-5 sm:p-6 border-b border-arc-line">
                 <div>
                   <p className="text-[10px] tracking-[0.3em] text-arc-gold uppercase">
                     {step === "form" ? "Finaliza tu pedido" : "Pedido enviado"}
