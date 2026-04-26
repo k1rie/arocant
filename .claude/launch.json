@@ -1,0 +1,13 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "arocant-dev",
+      "runtimeExecutable": "/opt/homebrew/bin/node",
+      "runtimeArgs": ["/Users/diegoguerrero/Desktop/Decants/arocant/node_modules/.bin/next", "dev"],
+      "port": 3001,
+      "autoPort": true,
+      "cwd": "/Users/diegoguerrero/Desktop/Decants/arocant"
+    }
+  ]
+}
